@@ -1,0 +1,385 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body css */
+
+body {
+  background: #f6f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 20px;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+
+
+/* sidebar css */
+.sidebar-section {
+  height: 100%;
+}
+
+.main-content {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.welcome-card {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f4f8ff;
+  border-radius: 12px;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 22px;
+}
+
+@media (max-width: 900px) {
+  .app-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+/* stats css */
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.stat-card {
+  padding: 20px;
+  border-radius: 16px;
+  min-height: 180px;
+}
+
+.respiratory {
+  background: #e0f3fa;
+}
+
+.temperature {
+  background: #ffe6e9;
+}
+
+.heart {
+  background: #ffe6f1;
+}
+
+.stat-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.stat-card h4 {
+  font-size: 14px;
+  color: #072635;
+  margin-bottom: 10px;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+  color: #072635;
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  color: #707070;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+/* diagnostics css */
+.diagnostic-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 20px;
+}
+
+.diagnostic-card h2 {
+  margin-bottom: 20px;
+  color: #072635;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.diagnostic-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.diagnostic-table thead {
+  background: #f6f7fb;
+}
+
+.diagnostic-table th {
+  text-align: left;
+  padding: 14px;
+  color: #072635;
+  font-size: 14px;
+}
+
+.diagnostic-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e6e6e6;
+  color: #555;
+  font-size: 14px;
+}
+
+.diagnostic-table tr:hover {
+  background: #fafafa;
+}
+
+
+
+/* diagnostics table */
+.diagnostic-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 20px;
+}
+
+.diagnostic-card h2 {
+  margin-bottom: 20px;
+  color: #072635;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.diagnostic-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.diagnostic-table thead {
+  background: #f6f7fb;
+}
+
+.diagnostic-table th {
+  text-align: left;
+  padding: 14px;
+  color: #072635;
+  font-size: 14px;
+}
+
+.diagnostic-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e6e6e6;
+  color: #555;
+  font-size: 14px;
+}
+
+.diagnostic-table tr:hover {
+  background: #fafafa;
+}
+
+
+
+
+/* lab result css */
+.lab-results-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.lab-results-card h2 {
+  color: #072635;
+  margin-bottom: 20px;
+}
+
+.lab-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lab-result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fc;
+  padding: 12px 16px;
+  border-radius: 10px;
+}
+
+.lab-result-item span {
+  font-size: 14px;
+  color: #072635;
+}
+
+.download-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.download-btn:hover {
+  transform: scale(1.1);
+}
+
+
+
+
+.sidebar {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  height: calc(100vh - 120px);
+  overflow-y: auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.sidebar-header h2 {
+  font-size: 24px;
+  color: #072635;
+  font-weight: 700;
+}
+
+.patient-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+/* navbar css */
+.navbar {
+  background: white;
+  border-radius: 20px;
+  padding: 20px 30px;
+  margin-bottom: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h2 {
+  color: #072635;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.nav-links li:hover {
+  background: #d8fcf7;
+}
+
+.active {
+  background: #01f0d0;
+  font-weight: bold;
+}
+
+.profile-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-nav img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.profile-nav h4 {
+  font-size: 14px;
+}
+
+.profile-nav p {
+  font-size: 12px;
+  color: gray;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+
+
+.app-container {
+  display: grid;
+  grid-template-columns: 280px 1fr 320px;
+  gap: 20px;
+  padding: 20px;
+  
+}
+
+.sidebar-wrapper {
+  width: 100%;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profile-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  background-color:white;
+  border-radius: 20px;
+  width: 300px;
+}
